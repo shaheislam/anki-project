@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:apps.ankiweb.net)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:git.sr.ht)",
+      "Bash(npm:*)",
+      "Bash(node --version)",
+      "Bash(npx prisma generate:*)",
+      "Bash(npx prisma migrate:*)",
+      "Bash(timeout 5 npm run dev)",
+      "Bash(chmod:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(lsof:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(kill:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "browser-tools",
+    "sequential-thinking",
+    "github",
+    "memory",
+    "git",
+    "fetch",
+    "duckduckgo",
+    "playwright",
+    "steampipe",
+    "context7"
+  ]
+}
